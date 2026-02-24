@@ -27,8 +27,11 @@ For families who want to be sure they are doing the thing, having a special toot
 **The Benefits of Using a Shabbos Toothbrush Are:**
 
 • It helps you keep your teeth clean without worrying about the law
+
 • It reduces the chance of bleeding or squeezing water out of the toothbrush
+
 • It makes you feel more confident and clear about what to do on Shabbat
+
 • It helps kids and adults develop habits
 
 In the end, a Shabbos toothbrush is not just a special product; it is a way to bring together your faith and your daily life. It helps people who follow the law keep their teeth clean while still following the rules of Shabbat. Whether your rabbi says you need one or you just want to be sure you are doing the thing, it is a good solution that is based on tradition.
