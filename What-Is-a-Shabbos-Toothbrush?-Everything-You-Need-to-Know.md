@@ -2,7 +2,7 @@ _**A Shabbos toothbrush is designed to help people maintain oral hygiene on Shab
 
 <img width="750" height="750" alt="image" src="https://github.com/user-attachments/assets/f35d3fac-2487-427c-bfed-55a11c16ce6e" />
 
-Maintaining hygiene while following Jewish law can be a bit tricky at times, and it requires some thought. One thing that has gotten a lot of attention in recent years is the [Shabbos Toothbrush](https://www.proprdental.com/). This special toothbrush is designed for use on Shabbat, and it helps people who follow Jewish law keep their teeth clean without worrying about doing something they should not do.
+Maintaining hygiene while following Jewish law can be a bit tricky at times, and it requires some thought. One thing that has gotten a lot of attention in recent years is the [**Shabbos Toothbrush**](https://www.proprdental.com/). This special toothbrush is designed for use on Shabbat, and it helps people who follow Jewish law keep their teeth clean without worrying about doing something they should not do.
 
 **Understanding the Rules of Law Is Important**
 
@@ -20,7 +20,7 @@ Another difference is how you use it. A lot of rabbis say you should brush your 
 
 **Do You Really Need a Shabbos Toothbrush?**
 
-Some rabbis say it is okay to use a [Soft Toothbrush](https://www.proprdental.com/pages/soft-toothbrushes) if you are careful. Others say you should use a Shabbos toothbrush to avoid any problems. It really depends on what your family does and what your rabbi says.
+Some rabbis say it is okay to use a [**Soft Toothbrush**](https://www.proprdental.com/pages/soft-toothbrushes) if you are careful. Others say you should use a Shabbos toothbrush to avoid any problems. It really depends on what your family does and what your rabbi says.
 
 For families who want to be sure they are doing the thing, having a special toothbrush for Shabbat can be a big help. It also teaches kids the importance of following the law and taking care of their teeth at the same time.
 
